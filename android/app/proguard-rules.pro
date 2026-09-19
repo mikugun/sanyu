@@ -1,0 +1,1 @@
+-keepclassmembers class cn.sanyu.app.MainActivity$Bridge { @android.webkit.JavascriptInterface <methods>; }

@@ -1,0 +1,24 @@
+apply plugin: 'com.android.application'
+def signing = new Properties()
+def signingFile = rootProject.file('../.android-private/signing.properties')
+if (signingFile.exists()) signingFile.withInputStream { signing.load(it) }
+android {
+    namespace 'cn.sanyu.app'
+    compileSdk 34
+    buildFeatures { buildConfig true }
+    defaultConfig { applicationId 'cn.sanyu.app'; minSdk 26; targetSdk 34; versionCode 4; versionName '0.3.0'; buildConfigField 'boolean', 'DIAGNOSTICS', 'false' }
+    signingConfigs {
+        release {
+            if (signingFile.exists()) {
+                storeFile rootProject.file('../.android-private/sanyu-release.jks')
+                storePassword signing['storePassword']; keyAlias signing['keyAlias']; keyPassword signing['keyPassword']
+            }
+        }
+    }
+    buildTypes {
+        release { minifyEnabled true; shrinkResources true; signingConfig signingConfigs.release; proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro' }
+        debug { applicationIdSuffix '.debug'; versionNameSuffix '-debug'; buildConfigField 'boolean', 'DIAGNOSTICS', 'true' }
+        diagnostic { initWith release; matchingFallbacks = ['release']; buildConfigField 'boolean', 'DIAGNOSTICS', 'true' }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}

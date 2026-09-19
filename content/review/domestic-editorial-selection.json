@@ -1,0 +1,229 @@
+{
+  "reviewedAt": "2026-09-13T08:04:27.105Z",
+  "purpose": "Explicit reviewed identities; adding a search result does not approve it",
+  "selections": [
+    {
+      "id": "netease-20769122",
+      "fingerprint": "ccf24905ceee6d5417d64e5f5ca22e4de540a4b89bacbacd07f5bfb08a2bdb28"
+    },
+    {
+      "id": "netease-18001009",
+      "fingerprint": "21da330f79303c7b3605afa6b84c9af1f595b25961b1424d87d721e68880aca3"
+    },
+    {
+      "id": "netease-32680235",
+      "fingerprint": "1271e7cb621d30e2a98e10099babe383c46cb4756bb249ab7fdb48b84dedbd49"
+    },
+    {
+      "id": "netease-535138625",
+      "fingerprint": "4c97f7e091bb1f7c8e2af2e9d3c4d1fafd5a753a3217d81638e5604147c9c810"
+    },
+    {
+      "id": "netease-5105904",
+      "fingerprint": "c62e578a6f0b94fb7e2bfd84d533a26c895dcebe28e45a1c9069c74dfb1b7eb2"
+    },
+    {
+      "id": "netease-405972370",
+      "fingerprint": "c9bb0bab63124c5db39489f58628c3496876f5ffcaefb31494fc96a543711f17"
+    },
+    {
+      "id": "netease-3407590112",
+      "fingerprint": "1460098f9238bdb40d450e781151028cb039694cd426cdc934fb8778d1f28dfc"
+    },
+    {
+      "id": "netease-569194613",
+      "fingerprint": "713ba31ed86068fe72e86245cb725ab61c524e8e87df02e112d963dfd1bc787f"
+    },
+    {
+      "id": "netease-469391955",
+      "fingerprint": "6d4a71b9b64a805a2560c7ef2f66f45b29063bc14073ab019ddf8a71f8f36ce9"
+    },
+    {
+      "id": "netease-139392",
+      "fingerprint": "b52bbe44a5680b6011cb7491ae429ff0d24d93cdf01333a848f2f358e1af77c4"
+    },
+    {
+      "id": "netease-4226232",
+      "fingerprint": "9abb11949341e253b9971700e06d364132dfdd5d5854eed1d7ffd3351f95423f"
+    },
+    {
+      "id": "netease-1810205052",
+      "fingerprint": "fbcd3c5973951992510babf9455079dfad5f0516b256d1c33fb9b86cd1331fe5"
+    },
+    {
+      "id": "netease-21330444",
+      "fingerprint": "04b5899f7c04d21393214a500a24ccf0ba92cd941b0c811cbe292a5e57bf9091"
+    },
+    {
+      "id": "netease-1410126683",
+      "fingerprint": "627dd385867075782bd22340be5788759cd758eb30d4c90a81a2da9c4ae789fa"
+    },
+    {
+      "id": "netease-1486507",
+      "fingerprint": "a4bb4d8b572822cb9f0f72282e11ed6c63825eba17267c8dd4594f406617077d"
+    },
+    {
+      "id": "netease-3398839507",
+      "fingerprint": "c25d4ea416b234647e59857d6de0ca028f0a3abd0396fbc86ab50443409fddf9"
+    },
+    {
+      "id": "netease-22084120",
+      "fingerprint": "6311ca6ac88b2d5f54e603375a6392ade3207d1fcc45c4d0c3a5e545101dda7f"
+    },
+    {
+      "id": "netease-1373500236",
+      "fingerprint": "8da5b9e6bec3061badd9a89501cf5132160cf717214b911ed4603d3106b72f69"
+    },
+    {
+      "id": "netease-559569705",
+      "fingerprint": "89e379664d81fc50672813e1171b5dfac05d9db4ca2da2f74f85712eed9b3e5d"
+    },
+    {
+      "id": "netease-1813512609",
+      "fingerprint": "545482424ab07788c1674bea898fd2f92971327df9e93f23709ccf47b834762b"
+    },
+    {
+      "id": "netease-1427342",
+      "fingerprint": "3c8e27d4b97a7b1067e585565cea6c9740c015f9854a0d1bbf6b4e068d19871e"
+    },
+    {
+      "id": "netease-31445772",
+      "fingerprint": "16fb57a8abaeaf9d8daf6f5568329d25b5739a5bfd069ce574314da504e18fa5"
+    },
+    {
+      "id": "netease-463157222",
+      "fingerprint": "efb1026aa0a2b89563f4e3a0a8b652e0802cac964ee54eedd16ce02a1c58ece9"
+    },
+    {
+      "id": "netease-34380395",
+      "fingerprint": "480c12e971924ec36c81aca460ac978d009bf037dc3745203afe3d96599fe6ad"
+    },
+    {
+      "id": "netease-27646205",
+      "fingerprint": "e9ac362fb492f77aa18158943d9158ab57b804db995767998af74ac14cb4b67e"
+    },
+    {
+      "id": "netease-29715551",
+      "fingerprint": "259ac4e1e969027194f12706dcb396e08abe13553dbd4e92a763c1700fe3b681"
+    },
+    {
+      "id": "netease-1888108371",
+      "fingerprint": "b384609dc94310f335044e36438e5706e353eea4a7449faa033bc448a701d89b"
+    },
+    {
+      "id": "netease-26494698",
+      "fingerprint": "c0cdeff751d8170cf85e4a6b5eaf4ebb93b6cbc5b3036298688420076e1a7155"
+    },
+    {
+      "id": "netease-29715559",
+      "fingerprint": "adc79ec40b1f2382b243d316d1948a9504511a5ae53d234e98bfb3821221288f"
+    },
+    {
+      "id": "netease-27859673",
+      "fingerprint": "607fa2c0d1aa892b68e9685ca243cfcf090ff8422cdf0b404156ac62db30d208"
+    },
+    {
+      "id": "netease-1409361290",
+      "fingerprint": "01a0694c6b0e13dcd7c1c4956df60ea9ef413e70a3e03cc73fe4557dc939c6cb"
+    },
+    {
+      "id": "netease-1409361292",
+      "fingerprint": "8f9a2743aa352a1b4f3b34e5192aadda7f3e014c9c870b49d2475a1806690bb9"
+    },
+    {
+      "id": "netease-16785467",
+      "fingerprint": "58ea69f9a9bf55884493a471e7e4d0a813273125a9458bc3aa31c8449928f496"
+    },
+    {
+      "id": "netease-26159281",
+      "fingerprint": "23ba6a1334127134d67e4d127718263959bc1713e771ccf519b86bbf8486eef1"
+    },
+    {
+      "id": "netease-452997946",
+      "fingerprint": "7e8342adee03963e8afe2dfbd655288533297cfbe77de8f00fe49f132d75f78e"
+    },
+    {
+      "id": "netease-1378159747",
+      "fingerprint": "34f6560be7502cf24a9cb4d1063db86cf98622dfeb40b23626b7c9d305d69856"
+    },
+    {
+      "id": "netease-26655232",
+      "fingerprint": "259dc8af93e81d62633d67cb1050ddf6baeb011335fea87481d1bcbcfb6b1a4e"
+    },
+    {
+      "id": "netease-864555391",
+      "fingerprint": "42e967ed62b0cde5238c547edf1bf6f8a18efb0cff30b76bcc665f458d20da14"
+    },
+    {
+      "id": "netease-17670028",
+      "fingerprint": "1809677c8b01abd1ae88a525b2b77a2ae8c2b774ab8744638481bcdb086c155c"
+    },
+    {
+      "id": "netease-2749430418",
+      "fingerprint": "4ce9c0d590a486a1c2f985432bf3f94a205336b6a7e75692959b70a52b17b0d5"
+    },
+    {
+      "id": "netease-2749430422",
+      "fingerprint": "f10d576122631a9074930d131a26e595efcab15231159b2915f20fa496ee1f88"
+    },
+    {
+      "id": "netease-4872980",
+      "fingerprint": "8246145edccb2b44c8d1e3949d3101ba6ea1cb31cdf60722bf2fb3ae6e58dcb4"
+    },
+    {
+      "id": "netease-421244551",
+      "fingerprint": "b0a57e3fde717d7125e943c67b4f4a778137f086fa0494e298ef8f636490cdec"
+    },
+    {
+      "id": "netease-421639623",
+      "fingerprint": "ed1972adeb8848080e9a9081a7f5841d3ff78724d7f069d502e21155fc8e4cf4"
+    },
+    {
+      "id": "netease-28876165",
+      "fingerprint": "c1651041a101cddbfd816ae7826144f33cccd610b5171058bd7cb58ce47a33a9"
+    },
+    {
+      "id": "netease-508867757",
+      "fingerprint": "0ba3317eaa86d517b59444228b083ab52f04482b38959baeb92cabb8e5a30bdd"
+    },
+    {
+      "id": "netease-567666042",
+      "fingerprint": "21c0de54ae703785877a99e4e55eb7b2cd5292e4c33d6a7e1aeb3a839e29c15f"
+    },
+    {
+      "id": "netease-1931538473",
+      "fingerprint": "c1a52cc15bd0cdde6e3b20f670d9feaacd33bdbeaab0790e8349cd2f732e1d6e"
+    },
+    {
+      "id": "netease-2020842115",
+      "fingerprint": "edaa2b1ef0d59d4ec775bc9063e1f9a6377058c83447016799e6b371d8dd3b80"
+    },
+    {
+      "id": "netease-288849",
+      "fingerprint": "68cd5228c72a3a30caca9fcaf33e1cf1d32426273e92c47540f094e5b9cd7f8c"
+    },
+    {
+      "id": "netease-1923004991",
+      "fingerprint": "19510fdcbf7e23c809b016e7d39c81fe8e0f3bec1818ee1b00439cfb12a315d6"
+    },
+    {
+      "id": "netease-1956551777",
+      "fingerprint": "08a33555098a365a9ed142747a7275b5761648383f6ddff15b27e2616fd65354"
+    },
+    {
+      "id": "netease-532668098",
+      "fingerprint": "a0249b7963881363f4096f524116106c946a2f70858189c97fbf59e0dd2af1d3"
+    },
+    {
+      "id": "netease-1409361293",
+      "fingerprint": "0f24d4d071825cf294ce19b90bcfd9bcfb0e65d2486ec35f7878d520870abfed"
+    },
+    {
+      "id": "netease-26159279",
+      "fingerprint": "31f93a75244baa6ae5847ca0187b87c460f0a11858095e1135ff81f8e27299b7"
+    }
+  ],
+  "notes": [
+    "Those Flowers guitar recording classified as Folk; Explosions in the Sky classified as post-rock (Rock)."
+  ]
+}

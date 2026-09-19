@@ -1,0 +1,101 @@
+[
+  {
+    "id": "quote-0",
+    "text": "人间有味是清欢。",
+    "lines": [
+      "人间有味",
+      "是清欢。"
+    ],
+    "author": "苏轼",
+    "work": "浣溪沙 · 细雨斜风作晓寒",
+    "source": {
+      "label": "维基文库",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1484055"
+    }
+  },
+  {
+    "id": "quote-1",
+    "text": "行到水穷处，坐看云起时。",
+    "lines": [
+      "行到水穷处，",
+      "坐看云起时。"
+    ],
+    "author": "王维",
+    "work": "终南别业",
+    "source": {
+      "label": "维基文库",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1982349"
+    }
+  },
+  {
+    "id": "quote-2",
+    "text": "此中有真意，欲辩已忘言。",
+    "lines": [
+      "此中有真意，",
+      "欲辩已忘言。"
+    ],
+    "author": "陶渊明",
+    "work": "饮酒 · 其五",
+    "source": {
+      "label": "维基文库",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2692638"
+    }
+  },
+  {
+    "id": "quote-3",
+    "text": "晚来天欲雪，能饮一杯无？",
+    "lines": [
+      "晚来天欲雪，",
+      "能饮一杯无？"
+    ],
+    "author": "白居易",
+    "work": "问刘十九",
+    "source": {
+      "label": "维基文库",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1982858"
+    }
+  },
+  {
+    "id": "quote-4",
+    "text": "且将新火试新茶。诗酒趁年华。",
+    "lines": [
+      "且将新火试新茶。",
+      "诗酒趁年华。"
+    ],
+    "author": "苏轼",
+    "work": "望江南 · 超然台作",
+    "source": {
+      "label": "维基文库",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2589938"
+    }
+  },
+  {
+    "id": "quote-5",
+    "text": "山中何事？松花酿酒，春水煎茶。",
+    "lines": [
+      "山中何事？",
+      "松花酿酒，",
+      "春水煎茶。"
+    ],
+    "author": "张可久",
+    "work": "人月圆 · 山中书事",
+    "source": {
+      "label": "维基文库",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1794239"
+    }
+  },
+  {
+    "id": "quote-6",
+    "text": "掬水月在手，弄花香满衣。",
+    "lines": [
+      "掬水月在手，",
+      "弄花香满衣。"
+    ],
+    "author": "于良史",
+    "work": "春山夜月",
+    "source": {
+      "label": "维基文库",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=1990831"
+    }
+  }
+]

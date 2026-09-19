@@ -1,0 +1,77 @@
+{
+  "checkedAt": "2026-09-12T15:48:05.631Z",
+  "records": [
+    {
+      "repo": "metowolf/Meting",
+      "commit": "1c2f4c98eed749200d9d7ff5cab329c4308f4268",
+      "date": "2026-02-27T08:40:12Z",
+      "files": [
+        {
+          "file": "LICENSE",
+          "sha256": "a237e65d8cc7c5b00008db5977b28e525caeffadfee0808408034f8959c6de20"
+        },
+        {
+          "file": "src/providers/netease.js",
+          "sha256": "b47f6454017c6d160a27ad71c27f3d28331e2339144ad5a42951e54b29a5b91c"
+        },
+        {
+          "file": "src/providers/tencent.js",
+          "sha256": "61eaebd4f8f8fc74720acbfc9d02fc3c0e92c33f947abcec8c6a8068f90236f8"
+        },
+        {
+          "file": "src/providers/kuwo.js",
+          "sha256": "836c89b7ec729dfbba806eb8f699a022d4b6ed53d94eb1505999955b8827013d"
+        }
+      ]
+    },
+    {
+      "repo": "NeteaseCloudMusicApiEnhanced/api-enhanced",
+      "commit": "a8c781fd64faab17fedfd46e0615a2609307f163",
+      "date": "2026-09-11T16:46:53Z",
+      "files": [
+        {
+          "file": "LICENSE",
+          "sha256": "e463bb821c363e6182f16ec1bf24405af3315b4adc72fc1402232fa98b9a0b12"
+        },
+        {
+          "file": "module/song_url_v1.js",
+          "sha256": "623d86b61967dd1f2e1a2facdf1d5cd00850a47a55a09eab74c6d749d081a24f"
+        },
+        {
+          "file": "module/song_detail.js",
+          "sha256": "a85e79d888667b645301597a8c755fc468d62be0506fa94ca98e551bf4ee58a9"
+        }
+      ]
+    },
+    {
+      "repo": "hitokoto-osc/sentences-bundle",
+      "commit": "e92f39455e28fb893651ff67c938ee1465f0aa21",
+      "date": "2026-09-05T14:27:41Z",
+      "files": [
+        {
+          "file": "LICENSE",
+          "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+        },
+        {
+          "file": "categories.json",
+          "sha256": "26d339fa38eee271c44cbac526740ebdcd3debf87d14b44326d7f124c2c18ad8"
+        }
+      ]
+    },
+    {
+      "repo": "chinese-poetry/chinese-poetry",
+      "commit": "b8594f81a89752241442f2ce267d6f66f96704ee",
+      "date": "2026-06-17T01:56:08Z",
+      "files": [
+        {
+          "file": "LICENSE",
+          "sha256": "c195319aeaa3ffcbe16aa5d26eec19eae5a42f84337dd2b3dc3c9d5ccbbd6507"
+        },
+        {
+          "file": "README.md",
+          "sha256": "2c5dff386efd9eaa08a1b64489538fc96637b9e530e9815a1563e6ee7f880020"
+        }
+      ]
+    }
+  ]
+}

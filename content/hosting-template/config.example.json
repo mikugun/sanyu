@@ -1,0 +1,10 @@
+{
+  "enabled": false,
+  "schema": 1,
+  "resolverBase": "https://YOUR-DOMAIN.example/audio/resolve",
+  "publicContentBase": "https://YOUR-DOMAIN.example/library/",
+  "allowedMediaHosts": [],
+  "recordings": [],
+  "recordingFields": ["stableRecordingId", "originalProvider", "originalTrackId", "version", "sha256", "duration", "objectKey", "mimeType"],
+  "responseFields": ["url", "headers", "expiresAt", "provider", "recordingId"]
+}
